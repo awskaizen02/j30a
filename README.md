@@ -7,3 +7,5 @@ this file modified on Feb3rd 2026
 checking stash command
 
 squash
+
+revert
