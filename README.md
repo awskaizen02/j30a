@@ -9,3 +9,5 @@ checking stash command
 squash
 
 revert
+rest
+ ignore
